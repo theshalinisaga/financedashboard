@@ -1,0 +1,115 @@
+.transactions {
+  margin-top: 30px;
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Heading */
+.transactions h2 {
+  margin-bottom: 15px;
+  color: #1e293b;
+}
+
+/* Search box */
+.transactions input {
+  padding: 10px 15px;
+  width: 260px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.transactions input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 5px rgba(99,102,241,0.3);
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+/* Header */
+th {
+  background: #1e293b;
+  color: white;
+  padding: 14px;
+  text-align: left;
+  font-weight: 500;
+}
+
+/* Cells */
+td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  color: #334155;
+}
+
+/* Row hover */
+tr:hover {
+  background: #f8fafc;
+  transition: 0.2s;
+}
+
+/* Zebra effect */
+tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+/* Amount colors */
+td:nth-child(2) {
+  font-weight: 600;
+}
+
+/* Income / Expense colors */
+td:last-child {
+  font-weight: 500;
+}
+
+td:last-child:contains("Income") {
+  color: green;
+}
+
+td:last-child:contains("Expense") {
+  color: red;
+}
+.add-btn {
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  padding: 6px 10px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background: #4f46e5;
+}
+
+/* income / expense colors */
+.income {
+  color: green;
+  font-weight: 600;
+}
+
+.expense {
+  color: red;
+  font-weight: 600;
+}
